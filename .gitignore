@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.collections/
+.models/
+.model/
+.Trash-0/
